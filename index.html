@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VARUN BIRYANI HOUSE</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <style>
+
+    body {
+      overflow-x: hidden;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.4rem;
+      color: #8B4513 ;
+    }
+
+    
+    .hero-section {
+      background-color: #FFF8F0;
+      padding: 80px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .hero-text { flex: 1; min-width: 280px; }
+
+    .hero-image { flex: 1; min-width: 280px; text-align: center; }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 500px;
+      height: 380px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    
+    .menu-section {
+      background-color: #fff;
+      padding: 60px 40px;
+    }
+
+    .cards-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      justify-content: center;
+    }
+
+    .menu-card {
+      flex: 1;
+      min-width: 240px;
+      max-width: 290px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+    }
+
+    .menu-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+
+    .menu-card .card-body { padding: 16px; }
+
+    
+    .about-section {
+      background-color: #FFF3E0;
+      padding: 60px 40px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .about-image { flex: 1; min-width: 280px; }
+
+    .about-image img {
+      width: 100%;
+      max-width: 480px;
+      height: 340px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .about-text { flex: 1; min-width: 280px; }
+
+    
+    .reservation-section {
+      background-color: #fff;
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .reservation-box {
+      max-width: 500px;
+      margin: 0 auto;
+      background: #FFF8F0;
+      padding: 32px;
+      border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    }
+
+    .reservation-box input,
+    .reservation-box select {
+      width: 100%;
+      padding: 10px 14px;
+      margin-bottom: 14px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+
+   
+    .testi-section {
+      background-color: #FFF3E0;
+      padding: 60px 40px;
+    }
+
+    .testi-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      justify-content: center;
+    }
+
+    .testi-card {
+      flex: 1;
+      min-width: 240px;
+      max-width: 300px;
+      background: #fff;
+      border-radius: 10px;
+      padding: 24px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+    }
+
+    .testi-card p { font-style: italic; color: #555; margin-bottom: 10px; }
+
+    .testi-card strong { color: #8B4513; }
+
+    
+    footer {
+      background: #3D1A00;
+      color: rgba(255,255,255,0.80);
+      padding: 32px 40px;
+      text-align: center;
+    }
+
+    footer .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 16px;
+    }
+
+    footer .footer-links a {
+      color: rgba(255,255,255,0.75);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    footer .footer-links a:hover { color: #FFD700; }
+
+  </style>
+</head>
+<body>
+
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+
+      <a class="navbar-brand" href="#"> BIRYANI HOUSE</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#specials">Specials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reservation">Reserve</a></li>
+        </ul>
+
+        <div class="d-flex gap-2">
+          <a href="login.html" class="btn btn-outline-warning btn-sm">Login</a>
+          <a href="signup.html" class="btn btn-warning btn-sm">Sign Up</a>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+
+  <!-- SECTION 1: HERO -->
+  <section class="hero-section">
+
+    <div class="hero-text">
+      <h4 class="text-warning"> </h4>
+      <h1 class="fw-bold display-4">ASALAINA<br>HYDERABADI<br> VIZAG BIRYANI</h1>
+      <p class="fs-5 mb-4 text-muted">Melaga-cooked & made with hate of North Biryani's. Experience the real taste of G-Pagal Hyderabad.</p>
+      <a href="#menu" class="btn btn-warning me-2">ORDER NOW</a>
+      <a href="#about" class="btn btn-outline-warning">OURSTORY</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://biryaaniwala.com/wp-content/uploads/2024/07/celebrity-eating-biryani.jpg" alt="Biryani" />
+    </div>
+
+  </section>
+
+
+  <!-- SECTION 2: MENU CARDS -->
+  <section class="menu-section" id="menu">
+
+    <h2 class="fw-bold text-center mb-2" style="color:#8B4513;">MAA SPECIAL OG'S </h2>
+    <p class="text-center text-muted mb-4">ESPECIAL DISHES IN OUR BIRYANI HOUSE .</p>
+
+    <div class="cards-row">
+
+      <div class="menu-card">
+        <img src="https://m.media-amazon.com/images/M/MV5BY2NiMjQ5YTYtNTRjNi00OGQ5LThhZmItNmRmMTNmYThjZWMzXkEyXkFqcGc@._V1_.jpg="Hyderabadi Biryani" />
+        <div class="card-body">
+          <h5 class="fw-bold" style="color:#8B4513;">CHICKEN DUM BIRYANI</h5>
+          <p class="text-muted small">MANCHI DOUBLE MASALA</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="fw-bold text-warning">₹580</span>
+            <a href="#reservation" class="btn btn-warning btn-sm">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="https://i.ytimg.com/vi/Bq3H0bSCQ6A/maxresdefault.jpg" alt="Chicken Biryani" />
+        <div class="card-body">
+          <h5 class="fw-bold" style="color:#8B4513;">MANDI</h5>
+          <p class="text-muted small">NALUGURU HAPPY GA TINNACHU</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="fw-bold text-warning">₹1280</span>
+            <a href="#reservation" class="btn btn-warning btn-sm">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+     
+    </div>
+
+  </section>
+
+
+  <!-- SECTION 3: ABOUT -->
+  <section class="about-section" id="about">
+
+    <div class="about-image">
+      <img src="https://cinemachaat.com/wp-content/uploads/2016/07/pellichoopulu-at-least-he-can-cook.jpg" alt="Our Kitchen" />
+    </div>
+
+    <div class="about-text">
+      <h4 class="text-warning">DEVARA KATHA</h4>
+      <h2 class="fw-bold mb-3" style="color:#8B4513;">MA KATHA TELIYALI ANTE MUNDU MEEKU DEVARA KATHA TELIYALI</h2>
+      <p class="text-muted mb-3">
+        BiryaniHouse anedi simple ga pettali ani kastam ga alochinchi simple ga pettam
+      </p>
+      <p class="text-muted mb-4">
+      
+      Ma goal okate Hyderabad lo  dorike biryani vizag ki serve cheyadam
+      </p>
+      <a href="#menu" class="btn btn-warning">MA MENU CHUDANDI SAARR</a>
+    </div>
+
+  </section>
+
+
+ 
+
+    
+
+
+  <!-- SECTION 5: REVIEWS -->
+  <section class="testi-section" id="reviews">
+
+    <h2 class="fw-bold text-center mb-4" style="color:#8B4513;">WHAT CUSTOMERS SAY</h2>
+
+    <div class="testi-row">
+
+      <div class="testi-card">
+        <p>"Emmana Biryani sirrr! Big fan My go-to every Friday evening. "</p>
+        <strong>5/5 — Pavan ,SHER-E-CODEGNAN</strong>
+      </div>
+
+      <div class="testi-card">
+        <p>"MY FAV BIRYANI PLACE NENU TINNEDI 2 SPOONLU GANI BANE UNDII "</p>
+        <strong>— VAMSI BUDUMURU, ANITS BANGARUKONDA</strong>
+      </div>
+
+      <div class="testi-card">
+        <p>"Ordered the family feast for myself , cold and not ontime. I loved every f-grain. 10/10!"</p>
+        <strong> — RAMAYYA ,AI-CEO</strong>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SECTION 6: RESERVATION -->
+  <section class="reservation-section" id="reservation">
+
+    <h2 class="fw-bold mb-2" style="color:#8B4513;">RESERVE YOUR TABLE</h2>
+    <p class="text-muted mb-4">Fill in the details below and we'll confirm your reservation.</p>
+
+    <div class="reservation-box">
+      <input type="text" placeholder="Your Name" />
+      <input type="tel" placeholder="Phone Number" />
+      <input type="date" />
+      <select>
+        <option disabled selected>Select Biryani</option>
+        <option>Hyderabadi Dum Biryani – ₹380</option>
+        <option>Royal Chicken Biryani – ₹280</option>
+        <option>Garden Veg Biryani – ₹220</option>
+        <option>Coastal Prawn Biryani – ₹420</option>
+        <option>Family Feast – ₹999</option>
+      </select>
+      <button class="btn btn-warning fw-bold w-100">CONFIRM RESERVATION</button>
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#specials">Specials</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#reservation">Reserve</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </div>
+
+    <p style="color:#FFD700; font-weight:bold; margin-bottom:4px;">🍛 BIRYANIhouse</p>
+    <p style="font-size:0.85rem;">📍 12, Nizam Palace Road, Hyderabad &nbsp;|&nbsp; 📞 +91 07042027</p>
+    <p style="font-size:0.82rem; margin-top:12px;">© 2026 BiryaniHouse | Created by Varun Kandukuri</p>
+
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
